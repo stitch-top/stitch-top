@@ -104,7 +104,8 @@
 | Dify 开源平台 | ✅ |
 | 提示词工程 · 工程化篇 | ✅ |
 | 工程化篇 · 资料库与上线 | ✅ |
-| 专精篇 | 🚧 更新中 |
+| 提示词工程 · 专精篇（上） | ✅ |
+| 专精篇（下） | 🚧 更新中 |
 
 <details>
 <summary>展开查看已发布文章</summary>
@@ -118,6 +119,7 @@
 - 2026-11-12 Dify 开源平台
 - 2026-11-18 提示词工程 · 工程化篇（[配套源码](https://github.com/stitch-top/ai/tree/main/articles/prompt-08-dify)）
 - 2026-11-27 工程化篇 · 资料库与上线（[配套源码](https://github.com/stitch-top/ai/tree/main/articles/prompt-09-dify)）
+- 2026-12-06 提示词工程 · 专精篇（上）（[配套源码](https://github.com/stitch-top/ai/tree/main/articles/prompt-10-dify)）
 
 </details>
 
