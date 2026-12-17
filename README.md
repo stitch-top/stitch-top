@@ -131,7 +131,8 @@
 | :--- | :--- | :--- | :---: |
 | [记账平台](https://github.com/stitch-top/projects-hub/tree/main/ledger-platform) | 多账号记账，账单按创建人隔离，支持统计汇总与消费分析 | Django 4.2 · Vue 3 · MySQL 8.0 | ✅ 可用 |
 
-账单管理与筛选导出、分类渠道维护、金额 TOP10、周/月/年汇总、消费分析、人员账号与角色授权、动态菜单。完整部署见 [项目 README](https://github.com/stitch-top/projects-hub/blob/main/ledger-platform/README.md)。
+账单管理与筛选导出、分类渠道维护、金额 TOP10、周/月/年汇总、消费分析、人员账号与角色授权、动态菜单。  
+完整部署见 [项目 README](https://github.com/stitch-top/projects-hub/blob/main/ledger-platform/README.md)。
 
 ---
 
