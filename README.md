@@ -40,7 +40,7 @@
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=stitch-top&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" width="407" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stitch-top&layout=compact&theme=radical&hide_border=true" alt="Top languages" width="364" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stitch-top&layout=compact&theme=radical&hide_border=true" alt="Top languages" width="309" />
 
 <img src="https://streak-stats.demolab.com/?user=stitch-top&theme=radical&hide_border=true" alt="Streak stats" />
 
@@ -125,6 +125,16 @@
 
 ---
 
+### 💼 个人项目
+
+| 项目 | 简介 | 技术栈 | 状态 |
+| :--- | :--- | :--- | :---: |
+| [记账平台](https://github.com/stitch-top/projects-hub/tree/main/ledger-platform) | 多账号记账，账单按创建人隔离，支持统计汇总与消费分析 | Django 4.2 · Vue 3 · MySQL 8.0 | ✅ 可用 |
+
+账单管理与筛选导出、分类渠道维护、金额 TOP10、周/月/年汇总、消费分析、人员账号与角色授权、动态菜单。完整部署见 [项目 README](https://github.com/stitch-top/projects-hub/blob/main/ledger-platform/README.md)。
+
+---
+
 ### 🐍 贡献格贪吃蛇
 
 <div align="center">
@@ -146,7 +156,7 @@
 4. 动态卡片依赖第三方服务（vercel.app / demolab.com）。若某张图不显示，直接删除对应 <img> 行即可，不影响其他内容。连续天数卡片旧域名 github-readme-streak-stats.demolab.com 已失效，现用 streak-stats.demolab.com。
 5. 想换配色，把 stats 卡片 URL 里的 theme=radical 换成 github_dark / tokyonight / dracula 等。
 6. GitHub 会过滤 <style> 标签和 class，但 <div align="center">、<picture>、<img width> 和 <details> 可用。
-7. 【卡片等高】不要用 height 属性——GitHub 会注入 style="height:auto;max-height:..."，把 height 抵消掉，两张卡仍按原始比例显示（stats 467×195、top-langs 300×140，比例不同故不等高）。正确做法是用 width：设相同高度 H 时，stats 宽 ≈ H×467/195、top-langs 宽 ≈ H×300/140。当前 H≈170 → 分别 width="407" 和 width="364"，两卡等高且同排。改尺寸时按此公式换算，别填一样的 width。
+7. 【卡片等高】不要用 height 属性——GitHub 会注入 style="height:auto;max-height:..."，把 height 抵消掉，两张卡按原始比例显示（stats 467×195、top-langs 300×165，比例不同故不等高）。正确做法是用 width：设相同高度 H 时，stats 宽 ≈ H×467/195、top-langs 宽 ≈ H×300/165。当前 H≈170 → 分别 width="407" 和 width="309"，两卡等高且同排。**注意**：top-langs 高度随语言数量变化（语言越多 SVG 越高，早期为 140、现为 165），每次语言种类增减后须重新读取 SVG 真实尺寸（`Invoke-WebRequest` 取返回内容开头看 `width/height/viewBox`），按公式重算右边 width；否则两卡又不等高。别填一样的 width。
 8. 贡献格贪吃蛇依赖 .github/workflows/snake.yml：建仓库时把该文件一并提交，并在 Settings → Actions → General → Workflow permissions 勾选 Read and write permissions，然后到 Actions 页手动 Run workflow 一次生成 output 分支；之后每日自动更新。
 9. 若贪吃蛇图片不显示，检查 output 分支是否存在、Actions 任务是否成功；也可删掉「贡献格贪吃蛇」整节，不影响其他内容。
 10. 贪吃蛇图片是 output 分支的远程地址，本地预览也走网络；仓库未建或未跑 workflow 时本地显示裂图属正常。VSCode 对 <picture>/<source> 支持有限，但会显示 <img> 的亮色图。
@@ -154,4 +164,5 @@
 12. 顶部链接用 emoji + 文字链接，刻意与「技能与工具」的图标徽章区分；如需换回徽章风格，参考旧版 for-the-badge 写法。
 13. 同目录残留的 me.gif / me.webp / banner.html / canvas-nest.js 为早期粒子连线方案的产物，README 已不再引用，可按需删除，不影响主页。
 14. 顶部「关于我」段落用左对齐纯文字，与上面居中的头像/tagline 形成主次；改写时保持 2-3 行、口语化，不堆叠经历。
+15. 「个人项目」表格收录独立作品（如记账平台，仓库 stitch-top/projects-hub）；新增项目在表格追加一行，链接指向对应仓库/目录，README 链接指向 blob 路径。表格内 URL 均为 `[文字](url)` 形式，避免裸 URL 后紧跟中文被 autolink 吞字。
 -->
