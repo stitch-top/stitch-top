@@ -105,6 +105,7 @@
 | 提示词工程 · 工程化篇 | ✅ |
 | 工程化篇 · 资料库与上线 | ✅ |
 | 提示词工程 · 专精篇（上） | ✅ |
+| 提示词工程 · 专精篇（中） | ✅ |
 | 提示词工程 · 专精篇（下） | 🚧 更新中 |
 
 <details>
@@ -120,7 +121,7 @@
 - 2026-11-18 提示词工程 · 工程化篇（[配套源码](https://github.com/stitch-top/ai/tree/main/articles/prompt-08-dify)）
 - 2026-11-27 工程化篇 · 资料库与上线（[配套源码](https://github.com/stitch-top/ai/tree/main/articles/prompt-09-dify)）
 - 2026-12-06 提示词工程 · 专精篇（上）（[配套源码](https://github.com/stitch-top/ai/tree/main/articles/prompt-10-dify)）
-
+- 2026-12-29 提示词工程 · 专精篇（中）（[配套源码](https://github.com/stitch-top/ai/tree/main/articles/prompt-11-dify)）
 </details>
 
 ---
